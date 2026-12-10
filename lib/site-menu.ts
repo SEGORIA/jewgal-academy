@@ -28,7 +28,7 @@ const f = (id: string, href: string, key: string): MenuLink => ({ id, href, labe
 
 export const DEFAULT_MENU: SiteMenu = {
   header: [
-    f("inicio", "/", "inicio"), f("academia", "/academia", "academia"), f("coaching", "/coaching-1-1", "coaching"),
+    f("inicio", "/", "inicio"), f("academia", "/academia", "academia"), f("devora", "/conoce-a-devora", "devora"), f("coaching", "/coaching-1-1", "coaching"),
     f("eventos", "/eventos", "eventos"), f("blog", "/blog", "blog"), f("contacto", "/contacto", "contacto"),
   ],
   footerAcademia: [

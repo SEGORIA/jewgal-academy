@@ -65,6 +65,9 @@ export default function Navbar() {
 
   const isLoggedIn = status === "authenticated" && !!session
   const isAdmin    = isPanelRole(session?.user?.role)
+  // Estas dos rutas abren sobre fondos oscuros. El menú conserva contraste
+  // alto hasta que el usuario comienza a desplazarse por la página.
+  const isDarkHero = pathname === "/" || pathname === "/conoce-a-devora"
 
   return (
     <>
@@ -111,7 +114,7 @@ export default function Navbar() {
         )}
       </AnimatePresence>
 
-      <nav className={`jnav${scrolled ? " scrolled" : ""}${pathname === "/" ? " over-hero" : ""}`} id="nav" aria-label="Navegación principal">
+      <nav className={`jnav${scrolled ? " scrolled" : ""}${isDarkHero ? " over-hero" : ""}`} id="nav" aria-label="Navegación principal">
         <Link href="/" aria-label={t("verSitio")}>
           <BrandLogo height={80} variant="square" priority />
         </Link>
